@@ -1,0 +1,70 @@
+{
+  "stats": [
+    { "label": "Total cases", "value": "49,326" },
+    { "label": "Unique buildings", "value": "5,481" },
+    { "label": "Weather IDs", "value": "64" },
+    { "label": "Time-step range", "value": "968-8,760" },
+    { "label": "Space range", "value": "1-231" },
+    { "label": "Demo package size", "value": "~234 MB" }
+  ],
+  "modalities": [
+    {
+      "name": "building/*.npz",
+      "description": "Graph-structured building representation used by downstream topology and energy tasks."
+    },
+    {
+      "name": "geometry/*.npz",
+      "description": "Polygon and geometry information from which graph structure can be reconstructed."
+    },
+    {
+      "name": "weather/*.npz",
+      "description": "Weather time series keyed by location, aligned with energy prediction experiments."
+    },
+    {
+      "name": "energy/**/*.npz",
+      "description": "Zone-level energy sequences stored in nested folders referenced by manifest.csv."
+    }
+  ],
+  "splits": [
+    {
+      "name": "split_p.csv",
+      "rows": "30,658",
+      "use": "Primary graph-to-energy benchmark split"
+    },
+    {
+      "name": "split_m.csv",
+      "rows": "18,668",
+      "use": "Primary mesh-to-graph benchmark split"
+    },
+    {
+      "name": "split_demo.csv",
+      "rows": "300",
+      "use": "Minimal subset for quick-start demos"
+    },
+    {
+      "name": "split_p_mesh.csv",
+      "rows": "4,901",
+      "use": "Mesh-oriented subset for G2E-related workflows"
+    },
+    {
+      "name": "split_m_mesh.csv",
+      "rows": "580",
+      "use": "Mesh-oriented subset for M2G workflows"
+    },
+    {
+      "name": "split_demo_mesh.csv",
+      "rows": "300",
+      "use": "Compact mesh demo split"
+    },
+    {
+      "name": "split_building_bias.csv",
+      "rows": "3,000",
+      "use": "Cross-building generalization analysis"
+    },
+    {
+      "name": "split_weather_bias.csv",
+      "rows": "3,000",
+      "use": "Cross-weather generalization analysis"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArchEGraph | Dataset, Task, Leaderboard</title>
+  <meta
+    name="description"
+    content="ArchEGraph GitHub Pages site for overview visuals, dataset details with embedded demo, task illustration, and anonymous leaderboard."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/ArchEGraph_logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="ArchEGraph home">
+        <img src="assets/ArchEGraph_logo.svg" alt="ArchEGraph logo" />
+      </a>
+      <nav class="nav">
+        <a href="#overview">Overview</a>
+        <a href="#dataset">Dataset</a>
+        <a href="#task">Task</a>
+        <a href="#leaderboard">Leaderboard</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-banner panel">
+        <img src="assets/ArchEGraph_abstract.png" alt="ArchEGraph abstract visualization" />
+      </section>
+
+      <section id="overview" class="panel section-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Overview</p>
+            <h1>Geometry, graph, and energy in one benchmark</h1>
+          </div>
+          <p>
+            ArchEGraph aligns polygon geometry, reconstructed graph topology, and zone-level energy behavior into one benchmark website.
+          </p>
+        </div>
+        <div class="overview-grid">
+          <div class="overview-copy">
+            <h2>Anonymous public presentation</h2>
+            <p class="lede">
+              This page keeps the structure focused: project overview, dataset details with demo, task illustration,
+              and a leaderboard prepared for future model releases.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="https://github.com/ArchEGraph/ArchEGraph" target="_blank" rel="noreferrer">Code Repository</a>
+              <a class="button secondary" href="https://huggingface.co/datasets/ArchEGraph/ArchEGraph" target="_blank" rel="noreferrer">Dataset on Hugging Face</a>
+            </div>
+            <p class="publish-note">
+              No author profile blocks are shown here, and leaderboard rows are anonymous IDs by default.
+            </p>
+          </div>
+          <figure class="media-card">
+            <img src="assets/pack_cases_graph_zone_overlay_8_20260502_082523.gif" alt="Animated ArchEGraph visualization" />
+            <figcaption>Overview visualization: buildings, graph structures, and zone-level overlays.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="dataset" class="panel section-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Dataset</p>
+            <h2>Dataset details and embedded demo</h2>
+          </div>
+          <p>
+            Summary statistics, modality layout, split definitions, and the interactive demo are grouped together here.
+          </p>
+        </div>
+        <div class="dataset-layout">
+          <article class="subpanel">
+            <p class="eyebrow">Dataset Snapshot</p>
+            <div id="stats-grid" class="stats-grid" aria-live="polite"></div>
+          </article>
+          <article class="subpanel demo-shell">
+            <p class="eyebrow">Demo</p>
+            <div class="iframe-shell">
+              <iframe
+                src="https://archegraph-archegraph-space.hf.space"
+                frameborder="0"
+                width="850"
+                height="450"
+                title="ArchEGraph interactive visualizer"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </article>
+          <article class="subpanel">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">Modalities</p>
+                <h2>Layout and modalities</h2>
+              </div>
+            </div>
+            <div id="modality-list" class="modality-list" aria-live="polite"></div>
+          </article>
+          <article class="subpanel">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">Splits</p>
+                <h2>Training and evaluation partitions</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Split</th>
+                    <th>Rows</th>
+                    <th>Use</th>
+                  </tr>
+                </thead>
+                <tbody id="split-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="task" class="panel section-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Task</p>
+            <h2>Two benchmark tasks</h2>
+          </div>
+          <p>
+            The benchmark couples M2G graph reconstruction from polygon geometry with G2E node-level load prediction from graph and weather signals.
+          </p>
+        </div>
+        <figure class="media-card task-figure">
+          <img src="assets/ArchEGraph_task.png" alt="ArchEGraph task overview" />
+          <figcaption>Task overview: mesh-to-graph reconstruction and graph-to-energy prediction.</figcaption>
+        </figure>
+      </section>
+
+      <section id="leaderboard" class="panel section-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Leaderboard</p>
+            <h2>Anonymous model performance board</h2>
+          </div>
+          <p>
+            Entries are presented using anonymous IDs. Update the data file later to add model results without changing the page structure.
+          </p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Entry ID</th>
+                <th>Task</th>
+                <th>Metric</th>
+                <th>Score</th>
+                <th>Split</th>
+                <th>Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboard-body"></tbody>
+          </table>
+        </div>
+        <p id="leaderboard-updated" class="footnote"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ArchEGraph website scaffold for GitHub Pages.</p>
+      <p>No personal profile content is rendered on this site by default.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

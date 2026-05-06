@@ -1,0 +1,32 @@
+{
+  "updated": "2026-05-06",
+  "entries": [
+    {
+      "id": "Anonymous-M2G-01",
+      "task": "M2G",
+      "metric": "TBD",
+      "score": "Pending",
+      "split": "split_m",
+      "status": "Awaiting release",
+      "notes": "Reserved slot for the first anonymous graph reconstruction baseline."
+    },
+    {
+      "id": "Anonymous-G2E-01",
+      "task": "G2E",
+      "metric": "TBD",
+      "score": "Pending",
+      "split": "split_p",
+      "status": "Awaiting release",
+      "notes": "Reserved slot for the first anonymous energy prediction baseline."
+    },
+    {
+      "id": "Anonymous-Demo-00",
+      "task": "Demo",
+      "metric": "Site integration",
+      "score": "Ready",
+      "split": "split_demo",
+      "status": "Published",
+      "notes": "Website structure is ready for future result updates by editing this JSON file only."
+    }
+  ]
+}
